@@ -1,20 +1,24 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 💧 برنامج حساب وتصميم شبكات الري
 
-# Run and deploy your AI Studio app
+تطبيق لحساب وتصميم شبكات الري (رشاشات وتنقيط) مع واجهة تفاعلية.
 
-This contains everything you need to run your app locally.
+## 🚀 عرض مباشر
 
-View your app in AI Studio: https://ai.studio/apps/drive/1coJULWSp3r_dNNkX6vT1IxaAmL70Xfaf
+**[https://yousef90901.github.io/irr/](https://yousef90901.github.io/irr/)**
 
-## Run Locally
+## ✨ المميزات
 
-**Prerequisites:**  Node.js
+- تصميم شبكات الري بالرشاشات
+- تصميم شبكات الري بالتنقيط
+- واجهة عربية تفاعلية
+- رسم توضيحي للشبكة
 
+## 🛠️ التشغيل المحلي
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. شغل `npm install`
+2. ضع `GEMINI_API_KEY` في `.env.local`
+3. شغل `npm run dev`
+
+## 📱 التطبيق
+
+مبني بـ React + TypeScript + Vite، مع دعم Android عبر Capacitor.
