@@ -1,0 +1,5 @@
+{
+  "name": "Irrigation Network Design App",
+  "description": "A web application for designing and calculating drip and sprinkler irrigation networks. It provides detailed calculations for system capacity, pipe diameters, pump power, and generates a schematic diagram of the network layout.",
+  "requestFramePermissions": []
+}
